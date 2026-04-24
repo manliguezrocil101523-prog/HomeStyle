@@ -8,7 +8,7 @@ from order import save_order
 from payment import save_payment
 
 app = Flask(__name__)
-app.secret_key = 'homestyle-secret-key-2024'
+app.secret_key = os.environ.get('SECRET_KEY', 'homestyle-secret-key-2024')
 
 FURNITURE = []
 categories = {
